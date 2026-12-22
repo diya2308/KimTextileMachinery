@@ -1,0 +1,1 @@
+console.log("Kim Textile Machinery website loaded successfully!");
